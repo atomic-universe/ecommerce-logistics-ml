@@ -266,30 +266,30 @@ if not st.session_state.predicted_days =='Enter Information':
 
 
 # --------------------- Sentiment model ---------------------------
-'''
-Having issue in data loading
 
-st.html("""
-<div class="page-header" style = 'margin-top: 2rem;'>
-    <div class="page-title">Sentiment <span>Model</span></div>
-    <div class="page-subtitle">
-        Customer review sentiment across Brazil — product-level wise,  
-        product satisfaction and sentiment patterns.
-    </div>
-</div>
-""")
+# Having issue in data loading
 
-st.subheader("Customer Sentiment analysis by product category.")
+# st.html("""
+# <div class="page-header" style = 'margin-top: 2rem;'>
+#     <div class="page-title">Sentiment <span>Model</span></div>
+#     <div class="page-subtitle">
+#         Customer review sentiment across Brazil — product-level wise,  
+#         product satisfaction and sentiment patterns.
+#     </div>
+# </div>
+# """)
 
-
-
-with st.form(key='review_sentiment_analysis'):
-    category_name =  st.selectbox(label='Select Catagory', options=review_analysis['product_category_name_english'].unique().tolist())
-
-    form_btn = st.form_submit_button("Analyse.")
+# st.subheader("Customer Sentiment analysis by product category.")
 
 
 
-if form_btn:
-    plot_wordcount_plot(category_name,review_analysis)
-'''
+# with st.form(key='review_sentiment_analysis'):
+#     category_name =  st.selectbox(label='Select Catagory', options=review_analysis['product_category_name_english'].unique().tolist())
+
+#     form_btn = st.form_submit_button("Analyse.")
+
+
+
+# if form_btn:
+#     plot_wordcount_plot(category_name,review_analysis)
+
