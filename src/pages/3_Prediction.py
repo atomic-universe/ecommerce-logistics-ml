@@ -266,8 +266,8 @@ if not st.session_state.predicted_days =='Enter Information':
 
 
 # --------------------- Sentiment model ---------------------------
-
-
+'''
+Having issue in data loading
 
 st.html("""
 <div class="page-header" style = 'margin-top: 2rem;'>
@@ -292,3 +292,4 @@ with st.form(key='review_sentiment_analysis'):
 
 if form_btn:
     plot_wordcount_plot(category_name,review_analysis)
+'''
