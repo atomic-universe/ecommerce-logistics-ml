@@ -26,8 +26,8 @@ if not 'predicted_days' in st.session_state:
 @st.cache_data
 def load_review_analysis_dataset():
     dataset = load_processed_data()
-    # return dataset['review_category_wise']
-    return dataset['product_category_reviews']
+    return dataset['review_category_wise']
+    # return dataset['product_category_reviews']
 
 
 @st.cache_data
